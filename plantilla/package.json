@@ -1,0 +1,1 @@
+{ "name": "la-misma-calle", "private": true, "scripts": { "jugar": "node herramientas/servidor.js", "revisa": "node herramientas/revisa.js && node herramientas/prueba.js" } }
